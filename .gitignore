@@ -1,0 +1,7 @@
+
+# Claude System
+.claude/quota-*.json
+.claude/weekly-*.json
+.claude/*.log
+.claude/sessions/
+.claude/ALERTS.log
