@@ -1,0 +1,18 @@
+{
+  "name": "jira_factory",
+  "version": "1.0.0",
+  "description": "Project migrated to Ultimate AI Agent System V2",
+  "scripts": {
+    "quota": "node scripts/quota-monitor.js status",
+    "quota:check": "node scripts/quota-monitor.js check",
+    "claude:watch": "node scripts/hooks/pre-claude.js && claude && node scripts/hooks/post-claude.js",
+    "git:auto": "node scripts/auto-git.js sync",
+    "git:commit": "node scripts/auto-git.js commit",
+    "git:push": "node scripts/auto-git.js push",
+    "session:save": "node .claude/session-sync.js save",
+    "session:load": "node .claude/session-sync.js load",
+    "session:list": "node .claude/session-sync.js list",
+    "session:current": "node .claude/session-sync.js current",
+    "sync:now": "node scripts/auto-git.js sync && node .claude/session-sync.js save 'manual sync'"
+  }
+}
